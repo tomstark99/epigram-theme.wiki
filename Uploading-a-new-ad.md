@@ -1,5 +1,3 @@
-# Uploading a new ad
-
 1. Navigate to `Assets/images`
 2. Click Add file, upload file and upload your image
 
