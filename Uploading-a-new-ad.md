@@ -15,6 +15,8 @@
 5. scroll to line `...`
 6. replace `... src="/assets/images/xxx.png">` with your new image name
 
+---
+
 7. create pull request into `tomstark99/dev`
 
 
